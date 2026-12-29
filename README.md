@@ -1,9 +1,8 @@
 # First to pass: reverse the lines of a file
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-u--hazel--marten--61--8892--first--to--pass--reverse--the--84196b2c-blue)](https://make.fun/c/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
-[![GitHub repository](https://img.shields.io/badge/GitHub-MiftzAphonk%2Fu--hazel--marten--61--8892--first--to--pass--reverse--the--84196b2c-black?logo=github)](https://github.com/MiftzAphonk/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
-[![Node.js 22](https://img.shields.io/badge/Node.js-22-green?logo=node.js)](https://nodejs.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/MiftzAphonk/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/MiftzAphonk/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
 
 Entry for the make.fun competition
 [u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c](https://make.fun/c/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c):
